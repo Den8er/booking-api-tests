@@ -4,7 +4,7 @@
 
 Два клиента претендуют на одно время. Изучите тесты API, защищающие последний свободный слот.
 
-[![Проверка бронирования](docs/preview.png)](https://den8er.github.io/booking-api-tests/?lang=ru)
+[![Проверка бронирования](docs/preview-ru.png)](https://den8er.github.io/booking-api-tests/?lang=ru)
 
 ## Проверить контракт
 
